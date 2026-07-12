@@ -22,8 +22,5 @@ If macOS blocks a command, Control-click it and choose Open, or use System Setti
 - Original/processed playback
 - 24-bit WAV or FLAC export
 
-## Important limitation
-This does not honestly claim to identify “Suno” or prove AI generation. The anomaly display highlights measurable signal behavior. Building a valid generator-specific detector requires a labeled dataset and validation against unseen files.
-
 ## Troubleshooting
 If launch fails, open `toolkit.log` in the folder. The launcher also displays the last error automatically.
